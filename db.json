@@ -1,0 +1,18 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "React Hooksの完全理解",
+      "content": "## 検索画面で使う二つの Hooks\n\nreact の検索画面を例に、入力値の保存と API からの記事取得を分けて考えます。\n\n- `useState` で検索欄の入力値を保存する\n- `useEffect` で最初に記事を取得する\n- 入力値が変わったら、取得済みの記事を絞り込む\n\n## 使い分けの目安\n\n画面上の値を覚えておくなら `useState`。外部の API と同期するなら `useEffect` を使います。",
+      "author": "Tech Taro",
+      "createdAt": "2026-05-14"
+    },
+    {
+      "id": 2,
+      "title": "Tailwind CSSで爆速コーディング",
+      "content": "## カードから余白をそろえる\n\n小さなカードを一つ作ってから、見出しと本文の余白をほかのカードにも適用すると作業が進みます。\n\n- 見出しには同じ文字サイズを使う\n- 狭い画面ではカードを一列に並べる\n- ボタンのフォーカス表示も確認する",
+      "author": "Front Engineer",
+      "createdAt": "2026-05-15"
+    }
+  ]
+}
